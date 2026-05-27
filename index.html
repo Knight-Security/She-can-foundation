@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Can Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+<nav>
+  <div class="nav-logo">She<span>Can</span> Foundation</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#pillars">Our Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="dark-toggle" onclick="toggleDark()" id="darkBtn">🌙 Dark Mode</button>
+</nav>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Empowering Women Since 2018</div>
+    <h1>Every Woman<br><em>Can</em> Rise.</h1>
+    <p class="hero-sub">
+      She Can Foundation is dedicated to unlocking the potential of women and girls through education, mentorship, and community — because a world where every woman can thrive is a world that thrives.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">✦ Get Involved</a>
+      <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Learn more ↓</button>
+    </div>
+    <div class="stats">
+      <div class="stat-item"><div class="stat-num">5,200+</div><div class="stat-label">Women Supported</div></div>
+      <div class="stat-item"><div class="stat-num">38</div><div class="stat-label">Communities Reached</div></div>
+      <div class="stat-item"><div class="stat-num">12</div><div class="stat-label">Programs Running</div></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1573497019418-b400bb3ab074?w=800&q=80" alt="Empowered woman smiling" />
+    </div>
+    <div class="hero-badge">
+      <div class="badge-icon">🌸</div>
+      <div class="badge-text"><strong>100% Free</strong>All programmes at no cost</div>
+    </div>
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="about-text reveal">
+    <span class="section-tag">Who We Are</span>
+    <h2 class="section-title">Built by Women,<br>For Every Woman</h2>
+    <div class="about-body">
+      <p>She Can Foundation was born from a simple belief: every woman, regardless of background, deserves the tools and support to build the life she envisions. We work at the intersection of education, economic empowerment, and mental well-being.</p>
+      <p>From skill-building workshops to mentorship circles and scholarships, our programmes meet women where they are — and walk alongside them toward where they want to be.</p>
+    </div>
+    <blockquote class="about-quote">
+      "When you educate a woman, you educate a generation. She Can exists to make that education possible for every woman who dares to dream."
+      <br><strong style="display:block;margin-top:.5rem;font-style:normal;color:var(--rose);">— Founder, She Can Foundation</strong>
+    </blockquote>
+  </div>
+  <div class="about-visual reveal">
+    <div class="about-img-grid">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80" alt="Women in community" style="aspect-ratio:3/4"/>
+      <img src="https://images.unsplash.com/photo-1607748851687-ba9a10438d69?w=400&q=80" alt="Workshop session" />
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&q=80" alt="Women learning" />
+    </div>
+  </div>
+</section>
+<section class="pillars" id="pillars">
+  <span class="section-tag">What We Do</span>
+  <h2 class="section-title" style="color:var(--white)">Our Four Pillars</h2>
+  <div class="pillar-grid">
+    <div class="pillar-card reveal">
+      <div class="pillar-icon">📚</div>
+      <h3>Education</h3>
+      <p>Scholarships, tutoring, and digital literacy programmes that keep girls in school and women in learning.</p>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-icon">💼</div>
+      <h3>Economic Empowerment</h3>
+      <p>Vocational training, micro-grants, and entrepreneurship coaching to help women achieve financial independence.</p>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-icon">🤝</div>
+      <h3>Mentorship</h3>
+      <p>Connecting aspiring women with experienced leaders through structured, compassionate mentorship circles.</p>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-icon">🧠</div>
+      <h3>Wellness</h3>
+      <p>Mental health resources, safe spaces, and community support networks that prioritise holistic wellbeing.</p>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal">
+      <span class="section-tag">Reach Out</span>
+      <h2 class="section-title">Let's Build<br>Together</h2>
+      <p>Whether you want to volunteer, partner, donate, or simply learn more — we'd love to hear from you.</p>
+      <div class="contact-detail"><span>📍</span><span>New Delhi, India</span></div>
+      <div class="contact-detail"><span>✉️</span><span>hello@shecantfoundation.org</span></div>
+      <div class="contact-detail"><span>📞</span><span>+91 98765 43210</span></div>
+    </div>
+    <div class="reveal">
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us how you'd like to get involved..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message →</button>
+        <div class="success-msg" id="successMsg">
+          ✅ Form Submitted Successfully — we'll be in touch soon!
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="footer-logo">SheCan Foundation</span>
+      <p>Empowering women through education, community, and unwavering belief in their potential.</p>
+      <div class="social-row">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">📷</a>
+        <a href="#" class="social-btn">fb</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#pillars">Our Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="#">Volunteer</a></li>
+        <li><a href="#">Donate</a></li>
+        <li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Apply for a Programme</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 She Can Foundation. All rights reserved.</span>
+    <span>Made with 💗 for every woman who dares to dream</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
